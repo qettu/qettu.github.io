@@ -84,7 +84,7 @@ tekstialue4 = document.getElementById("tekstialue4");
 tekstialue7 = document.getElementById("tekstialue7");
 
 if(tekstialue0!=null){
-	log("A rigged 3D character with dynamic hair. The arms and legs use inverse kinematics. The eyes use Bendy bones, drivers, complex bone parenting, and Shrinkwrap modifiers. ", tekstialue0)
+	log("A rigged 3D character with dynamic hair (wind moves hair particles). The arms and legs use inverse kinematics. The eyes use Bendy bones, drivers, bone parenting, and Shrinkwrap modifiers. ", tekstialue0)
 }
 if(tekstialue1!=null){
 	log("Sopwith F-1 Camel modeled with Blender \n\n I created this model along with its textures for a shortfilm, but the project is still in progress (the background is in the early stage, and the character is in the making). Most of the textures are procedural.", tekstialue1)

@@ -111,6 +111,10 @@ li.dropdown{
 }
 /* ----------------------------------------------------- */
 
+a {
+	overflow-wrap: anywhere;
+}
+
 textarea {
 	scrollbar-width: none;
 	resize: none;
