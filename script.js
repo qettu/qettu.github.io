@@ -68,10 +68,9 @@ emailKuvake.onclick = function() {overlayOn(); return false};
 //overlay_alue = document.getElementById("overlay");
 //overlay_alue.onclick = function() {overlayOff(); return false};
 
-
 // Tekstien lisääminen tekstialueisiin, koska rivinvaihtoja ei voi lisätä
 // ilman javascriptiä
-function log(text, tekstialue) {
+/*function log(text, tekstialue) {
     tekstialue.value = text + '\r\n';
 }
 
@@ -87,13 +86,13 @@ if(tekstialue0!=null){
 	log("A rigged 3D character with dynamic hair (wind moves hair particles). The arms and legs use inverse kinematics. The eyes use Bendy bones, drivers, bone parenting, and Shrinkwrap modifiers. ", tekstialue0)
 }
 if(tekstialue1!=null){
-	log("Sopwith F-1 Camel modeled with Blender \n\n I created this model along with its textures for a shortfilm, but the project is still in progress (the background is in the early stage, and the character is in the making). Most of the textures are procedural.", tekstialue1)
+	log("Sopwith F-1 Camel modeled with Blender \n\n I created this model along with its textures for a shortfilm, but the project is still in progress (the background is in the early stage, and the character is in the making). Most of the textures are procedural. \n Update: The background scene and character are almost finished.", tekstialue1)
 }
 if(tekstialue2!=null){
-	log("Futuristic corridor \n\n A simple 3D model with only procedural textures. ", tekstialue2)
+	log("Futuristic corridor \n\n A simple 3D model with only procedural textures.", tekstialue2)
 }
 if(tekstialue3!=null){
-	log("I have coded a program (using C++ and LunarG's Vulkan SDK) that can load 3D models and textures from .gltf files and pre-mipmapped KTX texture files. The base of the program is built by following Alexander Overvoorde's Vulkan tutorial (hyperlink below). I have later added Blinn-Phong lighting and some other features. The main code includes 3,000 lines of C++-code. In addition, the program contains GLSL-coded shaders translated into SPIR-V. ", tekstialue3)
+	log("I have coded a program (using C++ and LunarG's Vulkan SDK) that can load 3D models and textures from .gltf files and pre-mipmapped KTX texture files. The base of the program is built by following Alexander Overvoorde's Vulkan tutorial (hyperlink below). I have later added Blinn-Phong lighting and some other features. The main code includes 3,000 lines of C++-code. In addition, the program contains GLSL-coded shaders translated into SPIR-V.", tekstialue3)
 }
 if(tekstialue4!=null){
 	log("This old project combined wildlife photografing and programming. The Android app, made with Android Studio and Java, allows the user to save butterfly observations (including weather, temperature, location and species) and browse common butterflies based on their characteristics.", tekstialue4)
@@ -101,6 +100,7 @@ if(tekstialue4!=null){
 if(tekstialue7!=null){
 	log("Some calculators have a programming function. Using simple matrix multiplication and vectors, you can write a program that rotates an object and displays the result on the screen.\n Check out the code from hyperlink below.", tekstialue7)
 }
+*/
 
 // Finnish translations
 //log("Blenderillä mallinnettu Sopwith F-1 Camel.\n\n - Malli on toteutettu alusta asti itse.\n - Kaikki tekstuurit ovat itse valokuvattuja tai proseduraalisesti luotuja.\n - Projekti on edelleen kesken. Seuraava tavoite on maisema ja animoitu hahmo, joilla olisi mahdollista toteuttaa lyhyt, loppuun asti renderöity ja jälkiprosessoitu lyhytanimaatio.", tekstialue1)
